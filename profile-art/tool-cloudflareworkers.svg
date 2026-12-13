@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="32" viewBox="0 0 174 32" role="img">
+<title>Cloudflare Workers</title>
+<defs>
+  <linearGradient id="tide" x1="0%" x2="100%" y1="100%" y2="0%"><stop stop-color="#2160EC"/><stop offset="1" stop-color="#22D0F3"/></linearGradient>
+  <linearGradient id="panel" x1="0%" x2="100%" y1="80%" y2="0%"><stop stop-color="#101B2C"/><stop offset=".76" stop-color="#101B2C"/><stop offset="1" stop-color="#122C48"/></linearGradient>
+  <linearGradient id="gold" x1="0%" x2="100%"><stop stop-color="#FFDE3C"/><stop offset="1" stop-color="#FFEE83"/></linearGradient>
+</defs>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="173" height="31" rx="8" fill="#753512"/>
+<g transform="translate(11 7.5) scale(0.7083333333333334)" fill="#FFE4BB">
+<path d="m8.213.063 8.879 12.136-8.67 11.739h2.476l8.665-11.735-8.89-12.14Zm4.728 0 9.02 11.992-9.018 11.883h2.496L24 12.656v-1.199L15.434.063ZM7.178 2.02.01 11.398l-.01 1.2 7.203 9.644 1.238-1.676-6.396-8.556 6.361-8.313Z"/>
+</g>
+<text x="36" y="20.706" font-size="13" fill="#FFE4BB" font-weight="700" text-anchor="start" letter-spacing="0">Cloudflare Workers</text></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="32" viewBox="0 0 96 32" role="img">
+<title>Next.js</title>
+<defs>
+  <linearGradient id="tide" x1="0%" x2="100%" y1="100%" y2="0%"><stop stop-color="#2160EC"/><stop offset="1" stop-color="#22D0F3"/></linearGradient>
+  <linearGradient id="panel" x1="0%" x2="100%" y1="80%" y2="0%"><stop stop-color="#101B2C"/><stop offset=".76" stop-color="#101B2C"/><stop offset="1" stop-color="#122C48"/></linearGradient>
+  <linearGradient id="gold" x1="0%" x2="100%"><stop stop-color="#FFDE3C"/><stop offset="1" stop-color="#FFEE83"/></linearGradient>
+</defs>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="95" height="31" rx="8" fill="#171E2B" stroke="#415270"/>
+<g transform="translate(11 7.5) scale(0.7083333333333334)" fill="#FFFFFF">
+<path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/>
+</g>
+<text x="36" y="20.706" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="start" letter-spacing="0">Next.js</text></g></svg>

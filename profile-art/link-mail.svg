@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="40" viewBox="0 0 176 40" role="img">
+<title>Get in touch</title>
+<defs>
+  <linearGradient id="tide" x1="0%" x2="100%" y1="100%" y2="0%"><stop stop-color="#2160EC"/><stop offset="1" stop-color="#22D0F3"/></linearGradient>
+  <linearGradient id="panel" x1="0%" x2="100%" y1="80%" y2="0%"><stop stop-color="#101B2C"/><stop offset=".76" stop-color="#101B2C"/><stop offset="1" stop-color="#122C48"/></linearGradient>
+  <linearGradient id="gold" x1="0%" x2="100%"><stop stop-color="#FFDE3C"/><stop offset="1" stop-color="#FFEE83"/></linearGradient>
+</defs>
+<g font-family="Inter, Segoe UI, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="175" height="39" rx="11" fill="#093F5B"/>
+<path d="M2 5h20v14H2ZM2 6l10 8 10-8" transform="translate(17 10.0) scale(0.8333333333333334)" stroke="#83E6FF" stroke-width="1.95" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="47" y="25.067999999999998" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="start" letter-spacing="0">Get in touch</text>
+<path d="M5 19 19 5M5 5h14v14" transform="translate(144 12.5) scale(0.625)" stroke="#83E6FF" stroke-width="1.95" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g></svg>
