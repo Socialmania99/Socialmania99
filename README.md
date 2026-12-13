@@ -11,9 +11,9 @@
 
 <p align="center">
   <a href="https://www.socialmania99.com/"><strong>Meet Aero</strong></a> &nbsp;·&nbsp;
+  <a href="#github-stats">GitHub Stats</a> &nbsp;·&nbsp;
   <a href="#featured-projects">Featured projects</a> &nbsp;·&nbsp;
   <a href="https://github.com/Socialmania99?tab=repositories">All repositories</a> &nbsp;·&nbsp;
-  <a href="#github-stats">GitHub Stats</a> &nbsp;·&nbsp;
   <a href="#tech--tools">Tech &amp; Tools</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
 </p>
@@ -29,6 +29,46 @@ I like turning a small frustration into a shortcut. With Copyit, I can pull a co
 **[Aero](https://www.socialmania99.com/) is my 3D portfolio guide.** On my site, click the robot for one of 14 reactions with sound. Scroll for a tour or drag Aero to a better spot. The switch beside Contact takes you to the [Classic site](https://www.socialmania99.com/classic/).
 
 <br clear="right">
+
+## GitHub Stats
+
+<!-- profile-stats:start -->
+
+<p align="center">
+  <sub>Snapshot · 13 Dec 2026 &nbsp;·&nbsp; <a href="https://github.com/Socialmania99?tab=repositories&amp;sort=updated">Recently updated repositories</a></sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile-art/dashboard-small-dark.svg">
+    <source media="(max-width: 560px)" srcset="profile-art/dashboard-small-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="profile-art/dashboard-dark.svg">
+    <img src="profile-art/dashboard-light.svg" width="806" alt="Social Mania · GitHub overview. Stars 3, commits in the past year 179, pull requests 1, rank C+. 238 contributions. Current streak 9 days, longest streak 9 days.">
+  </picture>
+</p>
+
+<details>
+<summary><strong>View the numbers as text</strong></summary>
+
+| GitHub activity | 13 Dec 2026 |
+| --- | --- |
+| Stars earned | 3 |
+| Commits in the past year | 179 |
+| Pull requests | 1 |
+| Stats card rank | C+ |
+| Total contributions | 238 since 24 Mar 2023 |
+| Current streak | 9 days, Dec 5–13 |
+| Longest streak | 9 days, Nov 14–22 |
+
+**Most used languages** &nbsp; JavaScript 50.20% · HTML 17.70% · Python 12.50% · TypeScript 9.75% · CSS 9.23% · Shell 0.63%
+
+[GitHub Readme Stats](https://github-readme-stats.vercel.app/api?username=Socialmania99&show_icons=true&hide=issues,contribs&number_format=long) · [Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&layout=compact&langs_count=6) · [DemoLab daily streak data](https://streak-stats.demolab.com/?user=Socialmania99&mode=daily&type=json)
+
+<sub>Commits cover the past year. DemoLab counts contributions across all years. The services refresh independently, so the figures can differ from the GitHub calendar.</sub>
+
+</details>
+
+<!-- profile-stats:end -->
 
 ## Featured projects
 
@@ -97,46 +137,6 @@ On Windows, <kbd>F8</kbd> starts a run and <kbd>F6</kbd> stops it by default. Bo
 | --- | --- |
 | <img src="profile-art/donekwik.png" width="24" align="middle" alt=""> &nbsp;**[DoneKwik](https://github.com/Socialmania99/donekwik)** | Convert files, merge PDFs, crop images and trim media in the browser. The editors also work offline after the first visit. The optional downloader uses a separate server. |
 | <img src="profile-art/humanize.svg" width="24" align="middle" alt=""> &nbsp;**[Humanize.top](https://github.com/Socialmania99/humanize-top)** | Search a catalog of 141 tool pages. The writing editor can use a Cloudflare Worker or a compatible on-device model. Some catalog entries still need external services. |
-
-## GitHub Stats
-
-<!-- profile-stats:start -->
-
-<p align="center">
-  <sub>Snapshot · 13 Dec 2026 &nbsp;·&nbsp; <a href="https://github.com/Socialmania99?tab=repositories&amp;sort=updated">Recently updated repositories</a></sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile-art/dashboard-small-dark.svg">
-    <source media="(max-width: 560px)" srcset="profile-art/dashboard-small-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="profile-art/dashboard-dark.svg">
-    <img src="profile-art/dashboard-light.svg" width="806" alt="Social Mania · GitHub overview. Stars 3, commits in the past year 179, pull requests 1, rank C+. 238 contributions. Current streak 9 days, longest streak 9 days.">
-  </picture>
-</p>
-
-<details>
-<summary><strong>View the numbers as text</strong></summary>
-
-| GitHub activity | 13 Dec 2026 |
-| --- | --- |
-| Stars earned | 3 |
-| Commits in the past year | 179 |
-| Pull requests | 1 |
-| Stats card rank | C+ |
-| Total contributions | 238 since 24 Mar 2023 |
-| Current streak | 9 days, Dec 5–13 |
-| Longest streak | 9 days, Nov 14–22 |
-
-**Most used languages** &nbsp; JavaScript 50.20% · HTML 17.70% · Python 12.50% · TypeScript 9.75% · CSS 9.23% · Shell 0.63%
-
-[GitHub Readme Stats](https://github-readme-stats.vercel.app/api?username=Socialmania99&show_icons=true&hide=issues,contribs&number_format=long) · [Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&layout=compact&langs_count=6) · [DemoLab daily streak data](https://streak-stats.demolab.com/?user=Socialmania99&mode=daily&type=json)
-
-<sub>Commits cover the past year. DemoLab counts contributions across all years. The services refresh independently, so the figures can differ from the GitHub calendar.</sub>
-
-</details>
-
-<!-- profile-stats:end -->
 
 ## Tech & Tools
 
