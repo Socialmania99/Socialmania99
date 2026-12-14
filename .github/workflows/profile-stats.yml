@@ -1,0 +1,141 @@
+Socialmania99 / Socialmania99
+GITHUB ACTIONS
+Turn on profile counters
+Your README, dashboard and Python scripts are already in place. Add one workflow to refresh the numbers after pushes to main and check for other activity every hour.
+
+01Save the workflow on GitHub
+Open the editor and check the file path below. The code should start with name: Refresh profile stats. If the editor is empty, use Copy code and paste it there. Select Commit changes and commit to main.
+
+.github/workflows/profile-stats.yml
+Open GitHub editor  ↗
+Copy code
+Code selected. Press Ctrl+C or Command+C to copy.
+View code or add it manually
+If the link fails, open the empty file editor. Paste the full code below. If this file already exists, edit the existing workflow and review the change before committing.
+
+name: Refresh profile stats
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Test the installed counter scripts
+        run: python3 -B scripts/test_profile.py
+
+      - name: Count from GitHub and render the four dashboard layouts
+        env:
+          PROFILE_GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 -B - <<'PY'
+          import json, os, re, sys, time
+          from datetime import datetime, timezone
+          from pathlib import Path
+          sys.path.insert(0, 'scripts')
+          import github_stats as gh
+          import update_profile as app
+
+          today = datetime.now(timezone.utc).date()
+          page = Path('README.md')
+          before = page.read_text(encoding='utf-8')
+          block = before.split(app.START, 1)[1].split(app.END, 1)[0]
+
+          def previous(label):
+              match = re.search(r'^\| ' + re.escape(label) + r' \| (\d+)', block, re.M)
+              return int(match[1]) if match else None
+
+          def read(label, direct, backup, service):
+              for attempt in range(3):
+                  try:
+                      return direct(), 'GitHub API'
+                  except Exception as exc:
+                      print(f'::warning::{label} query {attempt+1} failed ({type(exc).__name__}).')
+                      if attempt < 2:
+                          time.sleep(3 * (attempt + 1))
+              print(f'::warning::Using {service} for {label}.')
+              return backup(), service
+
+          def overview():
+              result = gh.overview()
+              for value in result[:3]:
+                  app.count(value)
+              return result
+
+          def calendar(data):
+              return app.checked_streak(app.streak(data), today)
+
+          stats, source = read('overview', overview,
+              lambda: app.get_parsed(app.OVERVIEW + '&cache_seconds=21600', app.overview),
+              'GitHub Readme Stats')
+          runs, daily = read('calendar',
+              lambda: calendar(json.dumps(gh.streak(today))),
+              lambda: app.get_parsed(app.STREAK, calendar), 'DemoLab')
+          langs, languages = read('languages',
+              lambda: app.language_rows(gh.languages()),
+              lambda: app.get_parsed(app.LANGUAGES, app.languages), 'GitHub Readme Stats')
+
+          # A cached backup must not undo a newer GitHub result.
+          # Direct GitHub values can legitimately decrease, e.g. rolling commits.
+          metrics = [('Commits in the past year', stats[1], source),
+                     ('Total contributions', runs[0], daily)]
+          lines = [f'## Profile check · {today} UTC', '',
+                   '| Metric | Previous | New | Source |', '| --- | ---: | ---: | --- |']
+          for label, value, provider in metrics:
+              old = previous(label)
+              if provider != 'GitHub API' and old is not None and value < old:
+                  raise RuntimeError(f'{provider} returned an older {label} count. Keeping the saved dashboard.')
+              lines.append(f'| {label} | {old if old is not None else "–"} | {value} | {provider} |')
+
+          data = app.Data(*stats, langs, *runs, today, (source, languages, daily))
+          app.update(data)
+          content = page.read_text(encoding='utf-8')
+          prefix, body = content.split(app.START, 1)
+          body, suffix = body.split(app.END, 1)
+          body = body.replace('checks for changes four times a day.',
+                              'checks GitHub after pushes to main and on an hourly schedule.')
+          page.write_text(prefix + app.START + body + app.END + suffix, encoding='utf-8')
+          print(data.description)
+          lines.extend(['', data.description, '', f'Languages from {languages}.'])
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as report:
+              print('\n'.join(lines), file=report)
+          PY
+
+      - name: Publish only changed profile files
+        run: |
+          set -eu
+          git add -- README.md profile-art/dashboard-{dark,light,small-dark,small-light}.svg
+          if git diff --cached --quiet; then
+            echo "Checked successfully. No changes to publish." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile counters"
+          git push origin HEAD:main
+          echo "Published $(git rev-parse --short HEAD) to main." >> "$GITHUB_STEP_SUMMARY"
+02Check the first run
+After committing, check for a green tick beside Refresh profile stats. The run summary lists the previous and new counts. Several commits on the same day still earn one streak day.
+
+Check installation
+Open Actions  ↗
+What if the numbers stay the same?
+This page only opens the editor and checks public run status on request. You review and publish the file on GitHub. The workflow uses GitHub’s built-in token and updates the stats section and four dashboard images.
