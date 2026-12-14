@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="806" height="390" viewBox="0 0 806 390" role="img">
-<title>Social Mania · GitHub overview. Stars 3, commits in the past year 179, pull requests 1, rank C+. 238 contributions. Current streak 9 days, longest streak 9 days.</title>
+<title>Social Mania · GitHub overview. Stars 3, commits in the past year 188, pull requests 1, rank C+. 256 contributions. Current streak 10 days, longest streak 10 days.</title>
 <defs>
   <linearGradient id="tide" x1="0%" x2="100%" y1="100%" y2="0%"><stop stop-color="#2160EC"/><stop offset="1" stop-color="#22D0F3"/></linearGradient>
   <linearGradient id="panel" x1="0%" x2="100%" y1="80%" y2="0%"><stop stop-color="#F8FBFF"/><stop offset=".76" stop-color="#F8FBFF"/><stop offset="1" stop-color="#E8F3FF"/></linearGradient>
@@ -16,7 +16,7 @@
 <rect x="24" y="97" width="216" height="1" rx="0" fill="#CCDBEC"/>
 <path d="M2 12H7M17 12H22M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0" transform="translate(22 110) scale(0.75)" stroke="#065CB9" stroke-width="1.95" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="50" y="125" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">Commits · past year</text>
-<text x="240" y="125" font-size="19" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">179</text>
+<text x="240" y="125" font-size="19" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">188</text>
 <rect x="24" y="140" width="216" height="1" rx="0" fill="#CCDBEC"/>
 <path d="M5 7V17M7 5a2 2 0 1 1-4 0 2 2 0 1 1 4 0M7 19a2 2 0 1 1-4 0 2 2 0 1 1 4 0M20 19a2 2 0 1 1-4 0 2 2 0 1 1 4 0M18 17V9a4 4 0 0 0-4-4H11M14 2l-3 3 3 3" transform="translate(22 153) scale(0.75)" stroke="#065CB9" stroke-width="1.95" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="50" y="168" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">Pull requests</text>
@@ -31,48 +31,48 @@
 <path d="M7 6l-6 6 6 6m10 0 6-6-6-6M14 3l-4 18" transform="translate(22 21) scale(0.875)" stroke="#065CB9" stroke-width="1.95" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="53" y="38" font-size="18" fill="#102442" font-weight="700" text-anchor="start" letter-spacing="0">Most used languages</text>
 <clipPath id="bar"><rect x="23" y="59" width="350" height="12" rx="6"/></clipPath><g clip-path="url(#bar)">
-<rect x="23" y="59" width="174.182" height="12" rx="0" fill="#F7D54C"/>
-<rect x="198.682" y="59" width="60.444" height="12" rx="0" fill="#F16941"/>
-<rect x="260.626" y="59" width="42.246" height="12" rx="0" fill="#4399EF"/>
-<rect x="304.372" y="59" width="32.622" height="12" rx="0" fill="#4262CB"/>
-<rect x="338.493" y="59" width="30.802" height="12" rx="0" fill="#A47BF3"/>
-<rect x="370.795" y="59" width="2.205" height="12" rx="0" fill="#5FC6B5"/>
+<rect x="23" y="59" width="170.56" height="12" rx="0" fill="#F7D54C"/>
+<rect x="195.06" y="59" width="58.525" height="12" rx="0" fill="#F16941"/>
+<rect x="255.085" y="59" width="42.32" height="12" rx="0" fill="#4399EF"/>
+<rect x="298.905" y="59" width="31.12" height="12" rx="0" fill="#4262CB"/>
+<rect x="331.525" y="59" width="29.86" height="12" rx="0" fill="#A47BF3"/>
+<rect x="362.885" y="59" width="10.115" height="12" rx="0" fill="#5FC6B5"/>
 </g>
 <circle cx="28" cy="98" r="5" fill="#F7D54C"/>
 <text x="40" y="103" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">JavaScript</text>
-<text x="188" y="103" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">50.20%</text>
+<text x="188" y="103" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">49.16%</text>
 <circle cx="28" cy="132" r="5" fill="#F16941"/>
 <text x="40" y="137" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">HTML</text>
-<text x="188" y="137" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">17.70%</text>
+<text x="188" y="137" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">17.15%</text>
 <circle cx="28" cy="166" r="5" fill="#4399EF"/>
 <text x="40" y="171" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">Python</text>
-<text x="188" y="171" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">12.50%</text>
+<text x="188" y="171" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">12.52%</text>
 <circle cx="213" cy="98" r="5" fill="#4262CB"/>
 <text x="225" y="103" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">TypeScript</text>
-<text x="373" y="103" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">9.75%</text>
+<text x="373" y="103" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">9.32%</text>
 <circle cx="213" cy="132" r="5" fill="#A47BF3"/>
 <text x="225" y="137" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">CSS</text>
-<text x="373" y="137" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">9.23%</text>
+<text x="373" y="137" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">8.96%</text>
 <circle cx="213" cy="166" r="5" fill="#5FC6B5"/>
-<text x="225" y="171" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">Shell</text>
-<text x="373" y="171" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">0.63%</text>
+<text x="225" y="171" font-size="14" fill="#35506E" font-weight="500" text-anchor="start" letter-spacing="0">Kotlin</text>
+<text x="373" y="171" font-size="14" fill="#102442" font-weight="700" text-anchor="end" letter-spacing="0">2.89%</text>
 </g>
 <g transform="translate(0 216)">
 <rect x="0.75" y="0.75" width="804.5" height="172.5" rx="18" fill="url(#panel)" stroke="#CCDBEC"/>
 <rect x="270" y="28" width="1" height="118" rx="0" fill="#CCDBEC"/>
 <rect x="535" y="28" width="1" height="118" rx="0" fill="#CCDBEC"/>
 <path d="M4 5h16q2 0 2 2v13H2V7Q2 5 4 5M7 3v4m10-4v4M2 10h20M7 14h1m3 0h1m3 0h1m-9 3h1m3 0h1" transform="translate(125 23) scale(0.875)" stroke="#065CB9" stroke-width="1.95" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="135" y="88" font-size="37" fill="#102442" font-weight="700" text-anchor="middle" letter-spacing="0">238</text>
+<text x="135" y="88" font-size="37" fill="#102442" font-weight="700" text-anchor="middle" letter-spacing="0">256</text>
 <text x="135" y="115" font-size="15" fill="#35506E" font-weight="600" text-anchor="middle" letter-spacing="0">Total contributions</text>
 <text x="135" y="138" font-size="13" fill="#526881" font-weight="500" text-anchor="middle" letter-spacing="0">Since Mar 24, 2023</text>
 <path d="M3 17l6-6 4 4 8-9M14 6h7v7" transform="translate(660 23) scale(0.875)" stroke="#065CB9" stroke-width="1.95" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="670" y="88" font-size="37" fill="#102442" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<text x="670" y="88" font-size="37" fill="#102442" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
 <text x="670" y="115" font-size="15" fill="#35506E" font-weight="600" text-anchor="middle" letter-spacing="0">Longest streak</text>
-<text x="670" y="138" font-size="13" fill="#526881" font-weight="500" text-anchor="middle" letter-spacing="0">Nov 14 – 22</text>
+<text x="670" y="138" font-size="13" fill="#526881" font-weight="500" text-anchor="middle" letter-spacing="0">Nov 13 – 22</text>
 <circle cx="403" cy="66" r="40" fill="#E8F3FF"/>
 <circle cx="403" cy="66" r="38" fill="none" stroke="url(#tide)" stroke-linecap="round" stroke-width="4" stroke-dasharray="209 32" transform="rotate(-68 403 66)"/>
 <path transform="translate(391 14)" d="M12 0c2 6-5 7-4 13-2-2-3-3-3-6C-2 16 5 24 12 24s14-9 6-18c0 4-2 5-2 5 1-5-1-9-4-11Z" fill="#087FD4"/>
-<text x="403" y="78" font-size="33" fill="#102442" font-weight="700" text-anchor="middle" letter-spacing="0">9</text>
+<text x="403" y="78" font-size="33" fill="#102442" font-weight="700" text-anchor="middle" letter-spacing="0">10</text>
 <text x="403" y="127" font-size="15" fill="#065CB9" font-weight="700" text-anchor="middle" letter-spacing="0">Current streak</text>
-<text x="403" y="148" font-size="13" fill="#526881" font-weight="500" text-anchor="middle" letter-spacing="0">Dec 5 – 13</text>
+<text x="403" y="148" font-size="13" fill="#526881" font-weight="500" text-anchor="middle" letter-spacing="0">Dec 5 – 14</text>
 </g></g></svg>

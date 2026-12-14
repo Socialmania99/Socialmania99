@@ -4,6 +4,9 @@ import re
 import json
 import time
 from dataclasses import dataclass
+from concurrent.futures import ThreadPoolExecutor
+import os
+import github_stats
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from pathlib import Path
@@ -13,13 +16,15 @@ from xml.etree import ElementTree as ET
 
 from dashboard import draw
 
+RUNS = "https://github.com/Socialmania99/Socialmania99/actions/workflows/profile-stats.yml"
+
 ROOT = Path(__file__).resolve().parents[1]
 OVERVIEW = "https://github-readme-stats.vercel.app/api?username=Socialmania99&show_icons=true&hide=issues,contribs&number_format=long"
 LANGUAGES = "https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&layout=compact&langs_count=6"
 STREAK = "https://streak-stats.demolab.com/?user=Socialmania99&mode=daily&type=json"
 START = "<!-- profile-stats:start -->"
 END = "<!-- profile-stats:end -->"
-COLORS = {"JavaScript":"F7D54C","HTML":"F16941","Python":"4399EF","TypeScript":"4262CB","CSS":"A47BF3","Shell":"5FC6B5"}
+COLORS = {"JavaScript":"F7D54C","HTML":"F16941","Python":"4399EF","TypeScript":"4262CB","CSS":"A47BF3","Shell":"5FC6B5","Kotlin":"5FC6B5"}
 EXTRA_COLORS = ["FE87C7","7ABEDD","C7CB79","FFBB66","AF9CEC","57D2C6"]
 
 
@@ -31,7 +36,7 @@ def require(ok, detail):
 def get(url):
     req = Request(url, headers={"User-Agent":"Socialmania99-profile-dashboard/1.0",
                                 "Accept":"application/json" if url == STREAK else "image/svg+xml"})
-    with urlopen(req, timeout=25) as r:
+    with urlopen(req, timeout=18) as r:
         require(r.status == 200 and r.geturl().startswith("https://"), "Unexpected service response")
         raw = r.read(1_000_001)
         require(0 < len(raw) <= 1_000_000, "Empty or oversized card")
@@ -72,6 +77,17 @@ def overview(raw):
     return (*nums, grades[0])
 
 
+def language_rows(pairs):
+    rows = []
+    for name, percent in pairs:
+        require(re.fullmatch(r"[\w .#()+/\-]{1,48}", name), "Invalid language name")
+        require(len(rows) < 6 and 0 <= percent <= 100 and not any(x[0]==name for x in rows), "Invalid language distribution")
+        color = COLORS.get(name, EXTRA_COLORS[len(rows)])
+        rows.append((name,percent,color))
+    require(rows and abs(sum(x[1] for x in rows)-100) <= .04, "Language rows incomplete")
+    return sorted(rows, key=lambda x: -x[1])
+
+
 def languages(raw):
     rows = []
     for el in svg(raw).iter():
@@ -80,10 +96,8 @@ def languages(raw):
         match = re.fullmatch(r"(.{1,48}?)\s+([0-9]{1,3}(?:\.[0-9]{1,2})?)\s*%", words(el))
         require(match is not None, "Malformed language row")
         name, amount = match.groups()
-        require(len(rows)<6 and 0<=float(amount)<=100 and not any(item[0]==name for item in rows), "Invalid language percentage")
-        rows.append((name, float(amount), COLORS.get(name, EXTRA_COLORS[len(rows)])))
-    require(rows and abs(sum(r[1] for r in rows)-100) <= .04, "Language rows incomplete")
-    return sorted(rows, key=lambda x: -x[1])
+        rows.append((name,float(amount)))
+    return language_rows(rows)
 
 
 def count(value):
@@ -142,6 +156,7 @@ class Data:
     current: Run
     longest: Run
     today: date
+    sources: tuple = ("GitHub Readme Stats", "GitHub Readme Stats", "DemoLab")
 
     @property
     def since(self):
@@ -159,7 +174,7 @@ class Data:
         def summary(r):
             return r.label()+(", "+r.dates(self.today.year).replace(" – ","–") if r.length else "")
         return f'''<p align="center">
-  <sub>Snapshot · {stamp} &nbsp;·&nbsp; <a href="https://github.com/Socialmania99?tab=repositories&amp;sort=updated">Recently updated repositories</a></sub>
+  <sub>Checked {stamp} UTC &nbsp;·&nbsp; <a href="{RUNS}">Refresh history</a> &nbsp;·&nbsp; <a href="https://github.com/Socialmania99?tab=repositories&amp;sort=updated">Recently updated repositories</a></sub>
 </p>
 
 <p align="center">
@@ -172,7 +187,7 @@ class Data:
 </p>
 
 <details>
-<summary><strong>View the numbers as text</strong></summary>
+<summary><strong>View the numbers and their sources</strong></summary>
 
 | GitHub activity | {stamp} |
 | --- | --- |
@@ -188,7 +203,11 @@ class Data:
 
 [GitHub Readme Stats]({OVERVIEW}) · [Languages]({LANGUAGES}) · [DemoLab daily streak data]({STREAK})
 
-<sub>Commits cover the past year. DemoLab counts contributions across all years. The services refresh independently, so the figures can differ from the GitHub calendar.</sub>
+<sub>Overview from {self.sources[0]} · Languages from {self.sources[1]} · Streaks from {self.sources[2]}</sub>
+
+Commits cover the past year. Contributions cover the entire public calendar, including activity such as issues and pull requests. A day with several contributions adds one day to a streak. The language chart shows the share of bytes among the six largest languages in public repositories.
+
+The [refresh workflow](https://github.com/Socialmania99/Socialmania99/actions/workflows/profile-stats.yml) checks for changes four times a day. Each data source has its own cache, so a new contribution can take time to appear.
 
 </details>'''
 
@@ -208,26 +227,76 @@ def update(data, root=ROOT):
             name, content = draw(data,dark,small)
             ET.fromstring(content)
             cards[root/"profile-art"/name] = content
-    # A daily run with identical counts should not add empty commits.
-    date_pattern = r"\b\d{1,2} [A-Z][a-z]{2} \d{4}\b"
-    if (re.sub(date_pattern,"",old_block)==re.sub(date_pattern,"",new_block)
-            and all(p.exists() and p.read_text(encoding="utf-8")==v for p,v in cards.items())):
+    # Include a fresh date after the first successful check of each UTC day.
+    # Missing images are also repaired, even if the displayed numbers did not move.
+    if old_block == new_block and all(p.exists() and p.read_text(encoding="utf-8")==v
+                                      for p,v in cards.items()):
         return False
     for path, content in cards.items():
-        path.write_text(content, encoding="utf-8")
-    readme.write_text(prefix + START + new_block + END + suffix, encoding="utf-8")
+        if not path.exists() or path.read_text(encoding="utf-8") != content:
+            path.write_text(content, encoding="utf-8")
+    if new_block != old_block:
+        readme.write_text(prefix + START + new_block + END + suffix, encoding="utf-8")
     return True
 
 
+def checked_streak(values, today):
+    total, first, current, best = values
+    require(current.end <= today + timedelta(days=1) and best.end <= today + timedelta(days=1),
+            "Future streak dates")
+    # An active streak can end yesterday until the current day has finished.
+    require(not current.length or current.end >= today - timedelta(days=1),
+            "DemoLab returned an expired active streak")
+    return values
+
+
+def collect(today):
+    """Try the original card feeds independently. Query GitHub for a missing panel."""
+    checks = (
+        ("Overview", OVERVIEW, overview, github_stats.overview, "GitHub Readme Stats"),
+        ("Languages", LANGUAGES, languages, lambda:language_rows(github_stats.languages()), "GitHub Readme Stats"),
+        ("Streaks", STREAK, streak, lambda:streak(json.dumps(github_stats.streak(today))), "DemoLab"),
+    )
+
+    def fetch_one(spec):
+        label,url,parser,backup,source = spec
+        def validate(values):
+            if label == "Streaks":
+                return checked_streak(values,today)
+            if label == "Overview":
+                for x in values[:3]:
+                    count(x)
+            return values
+        try:
+            value = validate(get_parsed(url,parser))
+        except (RuntimeError, OSError, ValueError, KeyError, TypeError, ET.ParseError) as failure:
+            print(f"::warning::{label} primary source unavailable ({type(failure).__name__}). Trying GitHub.")
+            try:
+                value = validate(backup())
+                source = "GitHub API"
+            except Exception as second:
+                raise RuntimeError(f"{label} could not refresh ({type(second).__name__}). Previous dashboard kept.") from second
+        print(f"{label} checked via {source}.")
+        return value,source
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results = list(pool.map(fetch_one, checks))
+    stats, langs, runs = [x[0] for x in results]
+    return Data(*stats, langs, *runs, today,tuple(x[1] for x in results))
+
+
 def refresh():
-    overview_data = get_parsed(OVERVIEW,overview)
-    language_data = get_parsed(LANGUAGES,languages)
-    streak_data = get_parsed(STREAK,streak)
     today = datetime.now(timezone.utc).date()
-    data = Data(*overview_data, language_data, *streak_data, today)
-    require(data.current.end<=today+timedelta(days=1) and data.longest.end<=today+timedelta(days=1), "Future streak dates")
+    data = collect(today)
+    changed = update(data)
+    result = "Dashboard refreshed." if changed else "Checked successfully. No changes."
     print(data.description)
-    print("Dashboard refreshed." if update(data) else "No changes.")
+    print(result)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary,"a",encoding="utf-8") as out:
+            out.write(f"## Profile check · {today} UTC\n\n{result}\n\n{data.description}\n\n")
+            out.write(" | ".join(data.sources)+"\n")
 
 
 if __name__=="__main__":
