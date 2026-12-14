@@ -1,18 +1,3 @@
-Socialmania99 / Socialmania99
-GITHUB ACTIONS
-Turn on profile counters
-Your README, dashboard and Python scripts are already in place. Add one workflow to refresh the numbers after pushes to main and check for other activity every hour.
-
-01Save the workflow on GitHub
-Open the editor and check the file path below. The code should start with name: Refresh profile stats. If the editor is empty, use Copy code and paste it there. Select Commit changes and commit to main.
-
-.github/workflows/profile-stats.yml
-Open GitHub editor  ↗
-Copy code
-Code selected. Press Ctrl+C or Command+C to copy.
-View code or add it manually
-If the link fails, open the empty file editor. Paste the full code below. If this file already exists, edit the existing workflow and review the change before committing.
-
 name: Refresh profile stats
 
 on:
@@ -132,10 +117,5 @@ jobs:
           git commit -m "Refresh profile counters"
           git push origin HEAD:main
           echo "Published $(git rev-parse --short HEAD) to main." >> "$GITHUB_STEP_SUMMARY"
-02Check the first run
-After committing, check for a green tick beside Refresh profile stats. The run summary lists the previous and new counts. Several commits on the same day still earn one streak day.
 
-Check installation
-Open Actions  ↗
-What if the numbers stay the same?
 This page only opens the editor and checks public run status on request. You review and publish the file on GitHub. The workflow uses GitHub’s built-in token and updates the stats section and four dashboard images.
