@@ -1,34 +1,27 @@
 <p align="center">
-  <a href="https://www.socialmania99.com/"><img src="profile-art/social-mania.png" width="152" alt="Social Mania"></a>
+  <a href="https://www.socialmania99.com/">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="profile-art/intro-mobile-still.webp" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="profile-art/intro-wide-still.webp" />
+      <source media="(max-width: 600px)" srcset="profile-art/intro-mobile.webp" />
+      <img src="profile-art/intro-wide.webp" width="100%" alt="Social Mania, independent developer of tools for Chrome, Windows and Android. Meet Aero on my portfolio.">
+    </picture>
+  </a>
 </p>
 
-<h1 align="center">Hi, I’m Social Mania</h1>
-
 <p align="center">
-  <strong>I build clipboard, capture and automation tools for Chrome, Windows and Android.</strong><br>
-  <sub>Weekend developer in India &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Python &nbsp;·&nbsp; Kotlin</sub>
-</p>
-
-<p align="center">
-  <a href="https://www.socialmania99.com/"><strong>Meet Aero</strong></a> &nbsp;·&nbsp;
-  <a href="#github-stats">GitHub Stats</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Featured projects</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Socialmania99?tab=repositories">All repositories</a> &nbsp;·&nbsp;
-  <a href="#tech--tools">Tech &amp; Tools</a> &nbsp;·&nbsp;
+  <a href="#featured-projects"><strong>Featured&nbsp;projects</strong></a> &nbsp;&nbsp;
+  <a href="#github-stats">GitHub&nbsp;Stats</a> &nbsp;&nbsp;
+  <a href="#tech--tools">Tech&nbsp;&amp;&nbsp;Tools</a> &nbsp;&nbsp;
+  <a href="https://github.com/Socialmania99?tab=repositories">Repositories</a> &nbsp;&nbsp;
   <a href="#connect">Connect</a>
 </p>
 
----
+**Hi, I’m Social Mania.** I’m based in India and work outside tech. I started coding with AI on weekends to solve problems I kept running into during the week.
 
-<a href="https://www.socialmania99.com/"><img align="right" src="profile-art/aero.webp" width="116" alt="Aero, my interactive portfolio guide"></a>
+[**Copyit**](https://github.com/Socialmania99/copyit) lets me grab a command from a paused tutorial without retyping it. I use [**Archiv AI**](https://github.com/Socialmania99/archiv-ai) to save the chat that explains it and [**Click Automator Pro**](https://github.com/Socialmania99/click-automator-pro) to replay the setup steps.
 
-I work full-time outside software and spend my weekends building tools I wish I’d had during the week. I started coding with AI to solve small, everyday problems.
-
-A command in a paused tutorial is a good example. I use **Copyit** to grab the text from the screen, **Archiv AI** to save the conversation that explains it, and **Click Automator Pro** to replay the steps I keep repeating.
-
-**[Aero](https://www.socialmania99.com/) is my 3D portfolio guide.** On my site, click the robot for one of 14 reactions with sound. Scroll for a tour or drag Aero to a better spot. The switch beside Contact takes you to the [Classic site](https://www.socialmania99.com/classic/).
-
-<br clear="right">
+[**Meet Aero →**](https://www.socialmania99.com/) &nbsp; Click my 3D guide for 14 reactions with sound, or explore the [classic site](https://www.socialmania99.com/classic/).
 
 <a name="github-stats"></a>
 
