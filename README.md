@@ -17,9 +17,23 @@
   <a href="#connect">Connect</a>
 </p>
 
-**Hi, I’m Social Mania.** I’m based in India and work outside tech. I started coding with AI on weekends to solve problems I kept running into during the week.
+<h2 align="center">Simplify Work. Amplify Productivity.</h2>
 
-[**Copyit**](https://github.com/Socialmania99/copyit) lets me grab a command from a paused tutorial without retyping it. I use [**Archiv AI**](https://github.com/Socialmania99/archiv-ai) to save the chat that explains it and [**Click Automator Pro**](https://github.com/Socialmania99/click-automator-pro) to replay the setup steps.
+<p align="center">
+We develop productivity applications, browser extensions,
+and automation tools that simplify complex workflows,
+reduce repetitive tasks, and help people work more efficiently.
+</p>
+
+<p align="center">
+<b>Chrome Extensions · Windows Applications · Android Apps · AI Tools · Automation</b>
+</p>
+
+<p align="center">
+<a href="https://www.socialmania99.com/">Explore Our Website</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/Socialmania99?tab=repositories">Explore Our Projects</a>
+</p>
 
 [**Meet Aero →**](https://www.socialmania99.com/) &nbsp; Click my 3D guide for 14 reactions with sound, or explore the [classic site](https://www.socialmania99.com/classic/).
 
