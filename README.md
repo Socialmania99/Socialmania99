@@ -30,49 +30,27 @@ A command in a paused tutorial is a good example. I use **Copyit** to grab the t
 
 <br clear="right">
 
-## GitHub Stats
+<a name="github-stats"></a>
 
-<!-- profile-stats:start -->
-
-<p align="center">
-  <sub>Checked 14 Dec 2026 UTC &nbsp;·&nbsp; <a href="https://github.com/Socialmania99/Socialmania99/actions/workflows/profile-stats.yml">Refresh history</a> &nbsp;·&nbsp; <a href="https://github.com/Socialmania99?tab=repositories&amp;sort=updated">Recently updated repositories</a></sub>
-</p>
+## 📊 GitHub Stats
 
 <p align="center">
   <picture>
-    <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="profile-art/dashboard-small-dark.svg">
-    <source media="(max-width: 560px)" srcset="profile-art/dashboard-small-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="profile-art/dashboard-dark.svg">
-    <img src="profile-art/dashboard-light.svg" width="806" alt="Social Mania · GitHub overview. Stars 3, commits in the past year 188, pull requests 1, rank C+. 256 contributions. Current streak 10 days, longest streak 10 days.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Socialmania99&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;bg_color=00000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;cache_seconds=21600" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Socialmania99&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;bg_color=00000000&amp;title_color=1f2328&amp;text_color=1f2328&amp;icon_color=1f2328&amp;cache_seconds=21600" alt="Social Mania&#x27;s GitHub stats, including stars, commits in the past year and pull requests">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;langs_count=6&amp;title_color=ffffff&amp;text_color=ffffff&amp;cache_seconds=21600" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;langs_count=6&amp;title_color=1f2328&amp;text_color=1f2328&amp;cache_seconds=21600" alt="Most used languages across my public GitHub repositories">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Socialmania99&amp;hide_border=true&amp;background=00000000&amp;stroke=ffffff&amp;ring=ffffff&amp;fire=ffffff&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;currStreakLabel=ffffff&amp;sideLabels=ffffff&amp;dates=ffffff&amp;mode=daily&amp;timezone=UTC" />
+    <img src="https://streak-stats.demolab.com/?user=Socialmania99&amp;hide_border=true&amp;background=00000000&amp;stroke=1f2328&amp;ring=1f2328&amp;fire=1f2328&amp;currStreakNum=1f2328&amp;sideNums=1f2328&amp;currStreakLabel=1f2328&amp;sideLabels=1f2328&amp;dates=1f2328&amp;mode=daily&amp;timezone=UTC" alt="Total contributions, current streak and longest streak on GitHub, calculated daily by DemoLab">
   </picture>
 </p>
 
-<details>
-<summary><strong>View the numbers and their sources</strong></summary>
-
-| GitHub activity | 14 Dec 2026 |
-| --- | --- |
-| Stars earned | 3 |
-| Commits in the past year | 188 |
-| Pull requests | 1 |
-| Stats card rank | C+ |
-| Total contributions | 256 since 24 Mar 2023 |
-| Current streak | 10 days, Dec 5–14 |
-| Longest streak | 10 days, Nov 13–22 |
-
-**Most used languages** &nbsp; JavaScript 49.16% · HTML 17.15% · Python 12.52% · TypeScript 9.32% · CSS 8.96% · Kotlin 2.89%
-
-[GitHub Readme Stats](https://github-readme-stats.vercel.app/api?username=Socialmania99&show_icons=true&hide=issues,contribs&number_format=long) · [Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&layout=compact&langs_count=6) · [DemoLab daily streak data](https://streak-stats.demolab.com/?user=Socialmania99&mode=daily&type=json)
-
-<sub>Overview from GitHub Readme Stats · Languages from GitHub Readme Stats · Streaks from DemoLab</sub>
-
-Commits cover the past year. Contributions cover the entire public calendar, including activity such as issues and pull requests. A day with several contributions adds one day to a streak. The language chart shows the share of bytes among the six largest languages in public repositories.
-
-The [refresh workflow](https://github.com/Socialmania99/Socialmania99/actions/workflows/profile-stats.yml) checks for changes four times a day. Each data source has its own cache, so a new contribution can take time to appear.
-
-</details>
-
-<!-- profile-stats:end -->
+---
 
 ## Featured projects
 
