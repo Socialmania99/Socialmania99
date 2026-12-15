@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="42" viewBox="0 0 126 42" role="img">
+<title>Meet Aero</title>
+<rect x=".5" y=".5" width="125" height="41" rx="11" fill="#191a1e" stroke="#768397" stroke-opacity=".27"/>
+<text x="16" y="26.1" fill="white" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Meet Aero</text>
+<path transform="translate(94 12)" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M3 15 15 3M4 3h11v11"/>
+</svg>

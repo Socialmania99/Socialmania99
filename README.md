@@ -1,42 +1,28 @@
 <p align="center">
   <a href="https://www.socialmania99.com/">
     <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="profile-art/intro-mobile-still.webp" />
-      <source media="(prefers-reduced-motion: reduce)" srcset="profile-art/intro-wide-still.webp" />
-      <source media="(max-width: 600px)" srcset="profile-art/intro-mobile.webp" />
-      <img src="profile-art/intro-wide.webp" width="100%" alt="Social Mania, independent developer of tools for Chrome, Windows and Android. Meet Aero on my portfolio.">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile-art/brand/phone-dark-still.webp" />
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="profile-art/brand/phone-light-still.webp" />
+      <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="profile-art/brand/desk-dark-still.webp" />
+      <source media="(prefers-reduced-motion: reduce)" srcset="profile-art/brand/desk-light-still.webp" />
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile-art/brand/phone-dark.webp" />
+      <source media="(max-width: 600px)" srcset="profile-art/brand/phone-light.webp" />
+      <source media="(prefers-color-scheme: dark)" srcset="profile-art/brand/desk-dark.webp" />
+      <img src="profile-art/brand/desk-light.webp" width="100%" alt="Socialmania99 • Simplify Work. Amplify Productivity. Aero plays the copy, chat and automation keys.">
     </picture>
   </a>
 </p>
 
-
 <p align="center">
-  <a href="#featured-projects"><strong>Featured&nbsp;projects</strong></a> &nbsp;&nbsp;
-  <a href="#github-stats">GitHub&nbsp;Stats</a> &nbsp;&nbsp;
-  <a href="#tech--tools">Tech&nbsp;&amp;&nbsp;Tools</a> &nbsp;&nbsp;
-  <a href="https://github.com/Socialmania99?tab=repositories">Repositories</a> &nbsp;&nbsp;
-  <a href="#connect">Connect</a>
-</p>
-
-<h2 align="center">Simplify Work. Amplify Productivity.</h2>
-
-<p align="center">
-We develop productivity applications, browser extensions,
-and automation tools that simplify complex workflows,
-reduce repetitive tasks, and help people work more efficiently.
+  <strong>We build productivity tools for Chrome, Windows, and Android.</strong><br>
+  Copy a command from a paused video, save the AI chat that explains it, and replay the setup steps.
 </p>
 
 <p align="center">
-<b>Chrome Extensions · Windows Applications · Android Apps · AI Tools · Automation</b>
+  <a href="#featured-projects"><img src="profile-art/brand/products.svg" height="42" alt="Explore projects"></a>
+  &nbsp;
+  <a href="https://www.socialmania99.com/"><img src="profile-art/brand/aero.svg" height="42" alt="Meet Aero on our website"></a>
 </p>
-
-<p align="center">
-<a href="https://www.socialmania99.com/">Explore Our Website</a>
-&nbsp; • &nbsp;
-<a href="https://github.com/Socialmania99?tab=repositories">Explore Our Projects</a>
-</p>
-
-[**Meet Aero →**](https://www.socialmania99.com/) &nbsp; Click my 3D guide for 14 reactions with sound, or explore the [classic site](https://www.socialmania99.com/classic/).
 
 <a name="github-stats"></a>
 
@@ -45,11 +31,11 @@ reduce repetitive tasks, and help people work more efficiently.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Socialmania99&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;bg_color=00000000&amp;title_color=ffffff&amp;text_color=ffffff&amp;icon_color=ffffff&amp;cache_seconds=21600" />
-    <img src="https://github-readme-stats.vercel.app/api?username=Socialmania99&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;bg_color=00000000&amp;title_color=1f2328&amp;text_color=1f2328&amp;icon_color=1f2328&amp;cache_seconds=21600" alt="Social Mania&#x27;s GitHub stats, including stars, commits in the past year and pull requests">
+    <img src="https://github-readme-stats.vercel.app/api?username=Socialmania99&amp;show_icons=true&amp;count_private=true&amp;hide_border=true&amp;hide=issues%2Ccontribs&amp;bg_color=00000000&amp;title_color=1f2328&amp;text_color=1f2328&amp;icon_color=1f2328&amp;cache_seconds=21600" alt="GitHub activity, stars, commits in the past year and pull requests">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;langs_count=6&amp;title_color=ffffff&amp;text_color=ffffff&amp;cache_seconds=21600" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;langs_count=6&amp;title_color=1f2328&amp;text_color=1f2328&amp;cache_seconds=21600" alt="Most used languages across my public GitHub repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Socialmania99&amp;layout=compact&amp;hide_border=true&amp;bg_color=00000000&amp;langs_count=6&amp;title_color=1f2328&amp;text_color=1f2328&amp;cache_seconds=21600" alt="Most used languages across our public GitHub repositories">
   </picture>
   <br>
   <picture>
@@ -62,22 +48,29 @@ reduce repetitive tasks, and help people work more efficiently.
 
 ## Featured projects
 
-**December updates** &nbsp; [Copyit for Android](https://github.com/Socialmania99/copyit/blob/main/android/RELEASE-NOTES.md) is ready for testing. [Archiv AI](https://chromewebstore.google.com/detail/aiblbaikihodmpldcpdgeajkpcneoleo) is now available on the Chrome Web Store.
+<p align="center">
+  <a href="https://github.com/Socialmania99/copyit">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile-art/brand/copyit-dark-mobile.webp" />
+      <source media="(max-width: 600px)" srcset="profile-art/brand/copyit-light-mobile.webp" />
+      <source media="(prefers-color-scheme: dark)" srcset="profile-art/brand/copyit-dark.webp" />
+      <img src="profile-art/brand/copyit-light.webp" width="100%" alt="Copyit · Chrome, Windows and Android">
+    </picture>
+  </a>
+</p>
 
-### <img src="profile-art/copyit.png" width="32" align="middle" alt=""> &nbsp;[Copyit](https://github.com/Socialmania99/copyit) &nbsp; `v1.2.1`
+**Copy text from screenshots and paused videos.** Copyit keeps text, links, code and images in a searchable clipboard on your device. Pin frequently used clips or group them into folders.
 
-**Find a clip, copy text from an image or record a walkthrough.** Copyit keeps a searchable history on the device where you saved it. Organize text, code, links and images with tags, folders and pins.
+The [Android test build](https://github.com/Socialmania99/copyit/releases/tag/v1.2.1) lets you save a clip from Quick Settings or the Share menu. [See what’s included](https://github.com/Socialmania99/copyit/blob/main/android/RELEASE-NOTES.md).
 
-**New on Android** &nbsp; Share text or images to Copyit, save the clipboard from Quick Settings, or open the floating button without leaving the app you’re using. The [Android test APK](https://github.com/Socialmania99/copyit/releases/tag/v1.2.1) supports Android 8 and later. Google Play distribution is still pending.
-
-[Windows](https://www.socialmania99.com/copyit/windows.html) &nbsp;·&nbsp; [Chrome Web Store](https://chromewebstore.google.com/detail/copyit/phokgcdobnnnphlgjdolipokigmmlgfh) &nbsp;·&nbsp; [Video walkthrough](https://www.youtube.com/watch?v=yBsWLqtX6pM) &nbsp;·&nbsp; [Releases](https://github.com/Socialmania99/copyit/releases)
+[**Copyit**](https://github.com/Socialmania99/copyit) &nbsp; `v1.2.1` &nbsp;·&nbsp; [Windows](https://www.socialmania99.com/copyit/windows.html) &nbsp;·&nbsp; [Chrome Web Store](https://chromewebstore.google.com/detail/copyit/phokgcdobnnnphlgjdolipokigmmlgfh) &nbsp;·&nbsp; [Demo](https://www.youtube.com/watch?v=yBsWLqtX6pM) &nbsp;·&nbsp; [Releases](https://github.com/Socialmania99/copyit/releases)
 
 <details>
-<summary><strong>Compare Android, Chrome and Windows features and try three shortcuts</strong></summary>
+<summary><strong>Compare platforms and see Windows shortcuts</strong></summary>
 
 <p align="center"><img src="profile-art/copyit-dashboard.jpg" width="760" alt="Copyit for Windows showing saved clips and search filters"></p>
 
-- **Android** &nbsp; Capture Studio can record a region, the full screen or an app window on Android 14 and later. Add narration or a front-camera overlay, or stream to an RTMP destination. The floating button hides during capture.
+- **Android** &nbsp; The test APK supports Android 8 and later. Capture Studio can record a region, the full screen or an app window on Android 14 and later. Add narration or a front-camera overlay, or stream to an RTMP destination. The floating button hides during capture.
 - **Chrome** &nbsp; Keep clips open in the side panel next to your page. Extract text from the original image and preview it before copying. Customize button and highlight colors with a two-color gradient.
 - **Windows** &nbsp; Drag a box around text to copy it, keep the compact clipboard above your other apps, or record a window with system audio and a microphone.
 
@@ -91,16 +84,27 @@ On Windows, text recognition runs on your PC and automatic saving starts off. On
 
 </details>
 
-### <img src="profile-art/archiv-ai.png" width="32" align="middle" alt=""> &nbsp;[Archiv AI](https://github.com/Socialmania99/archiv-ai) &nbsp; `v1.2.0`
+<p align="center">
+  <a href="https://github.com/Socialmania99/archiv-ai">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile-art/brand/archiv-dark-mobile.webp" />
+      <source media="(max-width: 600px)" srcset="profile-art/brand/archiv-light-mobile.webp" />
+      <source media="(prefers-color-scheme: dark)" srcset="profile-art/brand/archiv-dark.webp" />
+      <img src="profile-art/brand/archiv-light.webp" width="100%" alt="Archiv AI · Chrome extension">
+    </picture>
+  </a>
+</p>
 
-**Keep the answer and the context around it.** Save a full ChatGPT or Claude conversation, including images, or select the messages worth sharing. When a thread continues, Archiv AI adds the new replies to the saved copy and marks it as updated.
+**Find the answer without rereading the whole chat.** Save a conversation from ChatGPT, Claude or Gemini to a searchable library on your computer. Export just the messages you need to PDF, Markdown, Notion or Obsidian.
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/aiblbaikihodmpldcpdgeajkpcneoleo) &nbsp;·&nbsp; [Project site](https://www.socialmania99.com/archiv-ai/) &nbsp;·&nbsp; [Full walkthrough](https://youtu.be/g7SU_ihZGlU) &nbsp;·&nbsp; [One-minute demo](https://www.youtube.com/shorts/w9bexuuwIJw) &nbsp;·&nbsp; [Releases](https://github.com/Socialmania99/archiv-ai/releases)
+[**Archiv AI**](https://github.com/Socialmania99/archiv-ai) &nbsp; `v1.2.0` &nbsp;·&nbsp; [Chrome Web Store](https://chromewebstore.google.com/detail/aiblbaikihodmpldcpdgeajkpcneoleo) &nbsp;·&nbsp; [Website](https://www.socialmania99.com/archiv-ai/) &nbsp;·&nbsp; [Walkthrough](https://youtu.be/g7SU_ihZGlU) &nbsp;·&nbsp; [One-minute demo](https://www.youtube.com/shorts/w9bexuuwIJw) &nbsp;·&nbsp; [Releases](https://github.com/Socialmania99/archiv-ai/releases)
 
 <details>
-<summary><strong>Explore the inbox, full conversation capture and nine export options</strong></summary>
+<summary><strong>Preview the inbox and compare all nine export formats</strong></summary>
 
 <p align="center"><img src="profile-art/archiv-inbox.webp" width="760" alt="Archiv AI inbox with a conversation preview and library navigation"></p>
+
+When a saved thread continues, Archiv AI can merge the new replies into the existing copy.
 
 Press <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> in a supported chat to open the export flow. Preview the conversation, pick the messages to keep and redact sensitive details before sharing.
 
@@ -112,14 +116,23 @@ Press <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> in a supported chat to op
 
 </details>
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="profile-art/click-light.png"><img src="profile-art/click-dark.png" width="32" align="middle" alt=""></picture> &nbsp;[Click Automator Pro](https://github.com/Socialmania99/click-automator-pro) &nbsp; `v2.0`
+<p align="center">
+  <a href="https://github.com/Socialmania99/click-automator-pro">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile-art/brand/click-dark-mobile.webp" />
+      <source media="(max-width: 600px)" srcset="profile-art/brand/click-light-mobile.webp" />
+      <source media="(prefers-color-scheme: dark)" srcset="profile-art/brand/click-dark.webp" />
+      <img src="profile-art/brand/click-light.webp" width="100%" alt="Click Automator Pro · Windows and Chrome">
+    </picture>
+  </a>
+</p>
 
-**Repeat a workflow on Windows or in a Chrome tab.** Record a sequence once, rearrange the steps and adjust the delays before replaying it. The Windows app comes as an x64 installer or a portable ZIP. The extension works with elements in the tab you select.
+**Record a task once, then replay it.** On Windows, capture a sequence of clicks and keystrokes, edit the timing and run it again. In Chrome, choose the page elements you want the extension to click.
 
-[Downloads](https://github.com/Socialmania99/click-automator-pro/releases/tag/v2.0) &nbsp;·&nbsp; [Chrome guide](https://github.com/Socialmania99/click-automator-pro/blob/main/extension/README.md) &nbsp;·&nbsp; [Windows setup](https://github.com/Socialmania99/click-automator-pro#install-and-try-one-click)
+[**Click Automator Pro**](https://github.com/Socialmania99/click-automator-pro) &nbsp; `v2.0` &nbsp;·&nbsp; [Windows and Chrome downloads](https://github.com/Socialmania99/click-automator-pro/releases/tag/v2.0) &nbsp;·&nbsp; [Chrome guide](https://github.com/Socialmania99/click-automator-pro/blob/main/extension/README.md) &nbsp;·&nbsp; [Windows setup](https://github.com/Socialmania99/click-automator-pro#install-and-try-one-click)
 
 <details>
-<summary><strong>See the dashboard and compare recording modes</strong></summary>
+<summary><strong>Compare click modes and keyboard shortcuts</strong></summary>
 
 <p align="center"><img src="profile-art/click-dashboard.png" width="760" alt="Click Automator Pro desktop dashboard in graphite mode"></p>
 
@@ -129,7 +142,7 @@ Press <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>E</kbd> in a supported chat to op
 
 For a repeated form or sequence of buttons, start with multi-target mode. Choose record and replay when the timing between clicks matters.
 
-On Windows, <kbd>F8</kbd> starts a run and <kbd>F6</kbd> stops it by default. Both editions offer graphite and light gray themes.
+The Windows app is available as an x64 installer or a portable ZIP. <kbd>F8</kbd> starts a run and <kbd>F6</kbd> stops it by default. Both editions offer graphite and light gray themes.
 
 </details>
 
@@ -137,12 +150,12 @@ On Windows, <kbd>F8</kbd> starts a run and <kbd>F6</kbd> stops it by default. Bo
 
 | Project | What you can do |
 | --- | --- |
-| <img src="profile-art/donekwik.png" width="24" align="middle" alt=""> &nbsp;**[DoneKwik](https://github.com/Socialmania99/donekwik)** | Convert files, merge PDFs, crop images and trim media in the browser. The editors also work offline after the first visit. The optional downloader uses a separate server. |
-| <img src="profile-art/humanize.svg" width="24" align="middle" alt=""> &nbsp;**[Humanize.top](https://github.com/Socialmania99/humanize-top)** | Search a catalog of 141 tool pages. The writing editor can use a Cloudflare Worker or a compatible on-device model. Some catalog entries still need external services. |
+| <img src="profile-art/donekwik.png" width="24" align="middle" alt=""> &nbsp;**[DoneKwik](https://github.com/Socialmania99/donekwik)** | Convert files, merge PDFs, crop images and trim media in the browser. The editors work offline after the first visit. Downloads require a separate server. |
+| <img src="profile-art/humanize.svg" width="24" align="middle" alt=""> &nbsp;**[Humanize.top](https://github.com/Socialmania99/humanize-top)** | Search 141 tool pages for writing, research and file conversion. The writing editor supports a compatible local model or a Cloudflare Worker. |
 
 ## Tech & Tools
 
-Select a tool to see where I use it in my projects.
+Select a technology to see how we use it in a project.
 
 **Languages**
 
@@ -155,7 +168,7 @@ Select a tool to see where I use it in my projects.
   <a href="https://github.com/Socialmania99/donekwik"><img src="profile-art/tool-css.svg" height="32" alt="CSS3"></a>
 </p>
 
-**Interfaces**
+**Apps and interfaces**
 
 <p>
   <a href="https://github.com/Socialmania99/click-automator-pro/blob/main/extension/README.md"><img src="profile-art/tool-googlechrome.svg" height="32" alt="Chrome Extensions"></a>
@@ -175,14 +188,16 @@ Select a tool to see where I use it in my projects.
   <a href="https://github.com/Socialmania99/humanize-top/blob/main/backend/worker.mjs"><img src="profile-art/tool-cloudflareworkers.svg" height="32" alt="Cloudflare Workers"></a>
 </p>
 
-### Under the hood
+### How we build
 
-I use **JavaScript** and **Manifest V3** for extensions. Copyit shares its interface across **Electron** on Windows and a **Kotlin** shell on Android. Click Automator Pro uses **Python** on Windows. My web projects range from a **Next.js** writing editor to a [**Three.js** robot](https://github.com/Socialmania99/Socialmania99.github.io/blob/main/aero.js).
+We use **JavaScript** and **Manifest V3** for Chrome extensions. Copyit shares its interface with the Windows app through **Electron** and the Android app through **Kotlin**. Click Automator Pro uses **Python** on Windows.
+
+[Meet Aero](https://www.socialmania99.com/), our interactive 3D guide. Tap the robot to try 14 reactions with sound, explore the [Three.js source](https://github.com/Socialmania99/Socialmania99.github.io/blob/main/aero.js), or visit the [classic website](https://www.socialmania99.com/classic/).
 
 <details>
 <summary><strong>Five design decisions you can trace to the code</strong></summary>
 
-| Question | My approach |
+| Question | Implementation |
 | --- | --- |
 | How can one interface work in Chrome and on Windows? | Copyit’s [compatibility layer](https://github.com/Socialmania99/copyit/blob/main/windows/app/shim.js) lets the desktop app reuse the extension interface. |
 | How does the Android app save a clip on demand? | The [Quick Settings tile](https://github.com/Socialmania99/copyit/blob/main/android/app/src/main/java/app/copyit/android/SaveTileService.kt) starts the save flow. The [floating control](https://github.com/Socialmania99/copyit/blob/main/android/app/src/main/java/app/copyit/android/FloatingService.kt) provides shortcuts over other apps. |
@@ -202,30 +217,33 @@ I use **JavaScript** and **Manifest V3** for extensions. Copyit shares its inter
 
 </details>
 
-## Support My Work
+## Open source
 
-If one of my tools saved you time, you can star the project, tell me what worked or buy me a coffee for my next weekend of coding.
+[Copyit](https://github.com/Socialmania99/copyit/blob/main/LICENSE), [Archiv AI](https://github.com/Socialmania99/archiv-ai/blob/main/LICENSE) and [DoneKwik](https://github.com/Socialmania99/donekwik/blob/main/LICENSE) are available under the MIT license. If you spot a bug, open an issue in the project repository with your platform, the steps you took and what happened.
+
+## Support Our Work
+
+If one of our tools saves you time, star the repository or share it with someone who does the same task.
 
 <p align="center">
-  <a href="https://buymeacoffee.com/socialmania99"><img src="profile-art/link-buymeacoffee.svg" height="46" alt="Buy me a coffee"></a>
+  <a href="https://buymeacoffee.com/socialmania99"><img src="profile-art/brand/support.svg" height="46" alt="Buy us a coffee"></a>
 </p>
 
 ## Connect
 
 <p align="center">
-  <strong>What’s one task you’d like to stop repeating?</strong><br>
-  Tell me what you do, which app you use and where you get stuck.
+  <strong>Which task would you like to stop repeating?</strong><br>
+  Tell us which app you use and walk us through the steps. Your examples help us decide what to build next.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Socialmania99"><img src="profile-art/link-github.svg" height="40" alt="GitHub / Socialmania99"></a>
-  <a href="https://www.socialmania99.com/"><img src="profile-art/link-globe.svg" height="40" alt="Portfolio"></a>
+  <a href="https://github.com/Socialmania99"><img src="profile-art/link-github.svg" height="40" alt="GitHub profile"></a>
+  <a href="https://www.socialmania99.com/"><img src="profile-art/brand/website.svg" height="40" alt="Website"></a>
   <a href="https://www.socialmania99.com/#contact"><img src="profile-art/link-mail.svg" height="40" alt="Get in touch"></a>
 </p>
 
 ---
 
 <p align="center">
-  <sub>Built on weekends in India &nbsp;·&nbsp; Projects under the MIT license</sub><br>
-  <sub><a href="https://github.com/Socialmania99/copyit/blob/main/LICENSE">Copyit</a> &nbsp;·&nbsp; <a href="https://github.com/Socialmania99/archiv-ai/blob/main/LICENSE">Archiv AI</a> &nbsp;·&nbsp; <a href="https://github.com/Socialmania99/donekwik/blob/main/LICENSE">DoneKwik</a></sub>
+  <sub>Built in India &nbsp;·&nbsp; <a href="https://github.com/Socialmania99?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="#github-stats">GitHub Stats</a> &nbsp;·&nbsp; <a href="#tech--tools">Tech &amp; Tools</a></sub>
 </p>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="42" viewBox="0 0 164 42" role="img">
+<title>Explore projects</title>
+<rect x=".5" y=".5" width="163" height="41" rx="11" fill="#185ad9" stroke="#768397" stroke-opacity=".27"/>
+<text x="16" y="26.1" fill="white" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Explore projects</text>
+<path transform="translate(132 12)" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M9 2v14M3 10l6 6 6-6"/>
+</svg>
